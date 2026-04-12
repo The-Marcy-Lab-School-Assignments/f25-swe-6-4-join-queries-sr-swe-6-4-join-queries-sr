@@ -10,7 +10,8 @@ What is the difference between `INNER JOIN` and `LEFT JOIN`? Give a concrete exa
 
 **Your answer:**
 
----
+--- 
+- `INNER JOIN` only returns rows with a match in both tables while `LEFT JOIN` will return rows with a match and rows with no value. For example, with `INNER JOIN` it's like an invite to a party for couples only(under a certain condition, you're invited) while `LEFT JOIN` is an all is welcome party, whether you have a partner or not you are invited. Inner join removes the data that doesnt satisfy the clause and left join accepts the data but gives it a null value.
 
 ## Question 2
 
@@ -26,6 +27,7 @@ GROUP BY users.user_id;
 **Your answer:**
 
 ---
+- The query will return a count of all bookmarks made by the user and group them by the user id. The reason users with zero bookmarks still appear is because `LEFT JOIN` is a keyword that returns all rows even if they dont have a match with another table. 
 
 ## Question 3
 
